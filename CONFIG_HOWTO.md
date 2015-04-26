@@ -13,7 +13,7 @@
 接着进行接线：
 
 - 连接USB/TTL和TinyAPRS的GND脚
-- 连接USB/TTL和TinyAPRS的数据线：USB/TTL的TX脚对TinyAPRS的RX脚；RX脚对TX脚交叉连接
+- 连接USB/TTL和TinyAPRS的数据脚：USB/TTL的TX脚对TinyAPRS的RX脚；RX脚对TX脚交叉连接
 
 连接并加电
 
@@ -32,17 +32,17 @@
 
 
 ## AT+CALL 设定呼号
-在作为Beacon或者Digi的时候，需要给设备指定一个有效的呼号，每次向外发送定位信标，或者转发的时候，设备会使用改呼号
+在作为Beacon或者Digi的时候，需要给设备指定一个有效的呼号，每次向外发送定位信标，或者转发的时候，设备会使用该呼号
 
-例如：设定该设备呼号:BG5HHP,SSID:7
+例如：设定设备呼号:BG5HHP,SSID:7
 
  - AT+CALL=BG5HHP-7 
 
 
 ## AT+SYMBOL 设定标记
-SYMBOL命令接收两个字符作为参数，第一个字符是符号表（symbol table），第二个字符是符号索引，请参考APRS101获得更多关于符号表的定义。
+SYMBOL命令接收两个字符作为参数，第一个字符是符号表（symbol table），第二个字符是符号索引，请参考APRS101文档获得更多关于符号表的定义。
 
-例如：设定使用第一个符号表‘/’，符号对应是JEEP '>'。这也是缺省设定的SYMBOL。
+例如：设定使用第一个符号表'/'，符号对应是JEEP '>'。(这也是缺省设定的SYMBOL)
 
 - AT+SYMBOL=/> 
 
@@ -108,4 +108,13 @@ TinyAPRS 固件1.0支持三种工作模式：
 
 将会返回：
 MYCALL: BG5HHP-7
+
+## 测试命令
+为了便于调试，这里提供了一个测试命令 !
+例如：连续发送3个beacon信标，每个间隔2秒
+
+- !3
+
+**注意:** 该命令仅在测试版本中有效。
+
 
