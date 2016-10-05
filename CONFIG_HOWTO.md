@@ -22,7 +22,7 @@
 
 一切顺利的话，你将看到设备启动的提示信息。如果你按下TinyAPRS上的复位按钮，则串口程序会反复显示启动的提示信息。（此外，如果你在串口程序中输入一个问号 ```?``` 并且回车，也可以得到同样的效果）
 ```
-TinyAPRS (KISS-TNC/GPS-Beacon) 1.1-XXXX (f1a0-rrrr)
+TinyAPRS (KISS-TNC/GPS-Beacon) 1.1-SNAPSHOT (f1a0-3736)
 MyCall: N0CALL
 Mode: 0
 RX:0, TX:0, ERR: 0
@@ -32,7 +32,7 @@ Free RAM: 531
  - 如果你希望看到完整的命令帮助信息，请在串口程序中输入两个问号 ```??``` 并且回车。
 
 ```
-TinyAPRS (KISS-TNC/GPS-Beacon) 1.1-SNAPSHOT (f1a0-3730)
+TinyAPRS (KISS-TNC/GPS-Beacon) 1.1-SNAPSHOT (f1a0-3736)
 MyCall: N0CALL
 Mode: 0
 RX:0, TX:0, ERR: 0
@@ -40,17 +40,18 @@ Free RAM: 448
 
 AT commands supported
 -----------------------------------------------------------
-AT+CALL=[CALLSIGN-SSID] ;Set my callsign
+AT+CALL=[CALLSIGN-SSID]         ;Set my callsign
 AT+DEST=[CALLSIGN-SSID]         ;Set destination callsign
 AT+PATH=[WIDE1-1,WIDE2-2]       ;Set PATH, max 2 allowed
 AT+SYMBOL=[SYMBOL_TABLE/IDX]    ;Set beacon symbol
-AT+BEACON=[45]          ;Set beacon interval, 0 to disable
+AT+BEACON=[45]                  ;Set beacon interval, 0 to disable
 AT+TEXT=[!3011.54N/12007.35E>]  ;Set beacon text
 AT+MODE=[0|1|2]                 ;Set device run mode
 AT+KISS=[1]                     ;Enter kiss mode
-?                               ;Display help messages
+??                              ;Display this help messages
 
 Copyright 2015, BG5HHP(shawn.chain@gmail.com)
+
 ```
 **注意：** 每个命令必须以回车或者换行符号结束，否则命令无法被系统识别。请检查你的串口访问程序，一般都有“添加回车换行”等选项。
 
