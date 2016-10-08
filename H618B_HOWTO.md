@@ -55,9 +55,9 @@ H618B        TinyAPRS
 如果你希望使用最新的Openwrt固件，并且切换到更快更方便的TinyAPRS Gate程序，那么请接着往下读。
 
 ### 3.1 准备H618B用的固件
-－ 定制的OpenWRT 14.07或15.05.1，调整内核参数，禁用UART console。
-－ TinyAPRS Gate程序，定制固件中已经预装。
-－ 常见USB串口驱动及调试程序，定制固件中已经预装。
+- 定制的OpenWRT 14.07或15.05.1，调整内核参数，禁用UART console。  
+- TinyAPRS Gate程序，定制固件中已经预装。  
+- 常见USB串口驱动及调试程序，定制固件中已经预装。  
 
 定制固件下载：https://hamclub.net/openwrt/build/customize/
 
