@@ -3,19 +3,18 @@
 ## 1. 关于H618B
 很多APRS爱好者曾经用H618B + OT + APRS4R来作为网关。这里介绍如何将H618B升级到最新的OpenWRt，然后用TinyAPRS Gate程序配合TinyAPRS来作为iGate网关。
 
-硬件信息：
+H618硬件信息：
 
   - CPU：BCM5354 240MHZ
   - 内存：32M DDR
   - 闪存：16M S29
   - USB x 1
 
-现在看起来，H618硬件已经很落后了，CPU慢，内存小，而且运行在古老的openwrt上，APRS4R基于Ruby解释，速度很慢，因此该路由器除了跑跑小程序，基本上可以淘汰了。
+现在看起来，H618硬件已经很落后了，CPU慢，内存少，而且运行在古老的openwrt上，APRS4R基于Ruby解释，速度很慢，因此该路由器如果不在软件上做文章，基本上可以淘汰了。
 
-用本方案，可以让你在32M的618上运行最新版的OpenWRT（15.05.1或14.07）,作为TinyAPRS iGate，并且可以兼顾上网路由器的功能。
+本方案，本着废物利用的原则，可以让你的32M内存H618B上运行最新版的OpenWRT（15.05.1或14.07）,作为TinyAPRS iGate，并且可以兼顾上网路由器的功能。
 
-
-![](https://raw.githubusercontent.com/shawnchain/aprs/master/doc/wiki/H618B_HOWTO/xxx.JPG)
+![](https://raw.githubusercontent.com/shawnchain/aprs/master/doc/wiki/H618B_HOWTO/H618B.JPG)
 
 本教程分硬件集成，和软件安装两部分。
 
