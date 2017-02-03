@@ -1,5 +1,7 @@
 #TinyAPRS TNC 配置手册#
 
+Copyright by BG5HHP 2015,2016,2017
+
 # 1. 设置准备工作
 
 首先，请先准备好：
