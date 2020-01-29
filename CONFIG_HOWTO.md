@@ -102,6 +102,7 @@ SYMBOL命令接收两个字符作为参数，第一个字符是符号表（symbo
 
 TinyAPRS 固件1.0支持三种工作模式： 
 
+- 调试配置模式 (Mode=0)
 - KISS协议的APRS TNC模式 （Mode=1）
 - 读取GPS数据的 Tracker信标模式 （Mode=2）
 - 数字中继转发的 Digi模式 （Mode=3）
